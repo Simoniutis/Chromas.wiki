@@ -1,1 +1,1 @@
-Welcome to the Chromas wiki!
+Programavimo inžinerijos modulio laboratorinio darbo testavimas.
